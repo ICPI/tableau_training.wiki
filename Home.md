@@ -1,4 +1,5 @@
 # Welcome to the ICPI Tableau Training! 
 
-Here you can find the agenda, additional resources and training materials.
+Use the links on the right to see the agenda, additional resources and training materials.
+
 
